@@ -1,0 +1,371 @@
+{
+  "pengguna": [
+    {
+      "username": "admin",
+      "peran": "Admin",
+      "nama": "Administrator",
+      "sandi": "42d2719036259c694cfe67ed1460563c559de6538e810bbc65431faf7c63bcb9"
+    },
+    {
+      "username": "dosen",
+      "peran": "Dosen",
+      "nama": "Dosen Pengampu",
+      "sandi": "dc1474dc2ac37d68727591cdf8163338f6ec4827d06623d26372193d886cbaf1"
+    }
+  ],
+  "mahasiswa": [
+    {
+      "nim": "0110226003",
+      "nama": "ALRASYA DEVENDRA"
+    },
+    {
+      "nim": "0110226004",
+      "nama": "HANIF AL GHIFARI"
+    },
+    {
+      "nim": "0110226005",
+      "nama": "SUCI FRANANDWITA"
+    },
+    {
+      "nim": "0110226008",
+      "nama": "RUSQI YUDHA WASTU"
+    },
+    {
+      "nim": "0110226009",
+      "nama": "AMAM MARWA"
+    },
+    {
+      "nim": "0110226013",
+      "nama": "SEBASTIAN ABDILAH"
+    },
+    {
+      "nim": "0110226015",
+      "nama": "MUHAMMAD NAFIS NASHRULLAH"
+    },
+    {
+      "nim": "0110226017",
+      "nama": "M. RAJA MANGI MARISA"
+    },
+    {
+      "nim": "0110226019",
+      "nama": "FAISAL FEBRIANSYAH"
+    },
+    {
+      "nim": "0110226020",
+      "nama": "NAUFAL HENRY PUTRA"
+    },
+    {
+      "nim": "0110226021",
+      "nama": "AUFA DZAKY ZUHDI WICAKSONO"
+    },
+    {
+      "nim": "0110226024",
+      "nama": "MUHAMMAD RIFHAN KASYFA"
+    },
+    {
+      "nim": "0110226025",
+      "nama": "APRINALDI"
+    },
+    {
+      "nim": "0110226031",
+      "nama": "TINUK NIKE WIDI ASMORO"
+    },
+    {
+      "nim": "0110226035",
+      "nama": "MOHAMMAD ZIDANE ALKAAF"
+    },
+    {
+      "nim": "0110226036",
+      "nama": "MOHAMMAD HARITS NAWFAL RAMADHANA"
+    },
+    {
+      "nim": "0110226038",
+      "nama": "ABDULLAH AZZAM"
+    },
+    {
+      "nim": "0110226042",
+      "nama": "DION NUGRAHA MUHARAMSYAH"
+    },
+    {
+      "nim": "0110226045",
+      "nama": "NUR FAIJATUL ANISA"
+    },
+    {
+      "nim": "0110226047",
+      "nama": "MUHAMMAD ALGHIFARI MALIK"
+    },
+    {
+      "nim": "0110226050",
+      "nama": "RAHMAT CAMPA AULIA"
+    },
+    {
+      "nim": "0110226053",
+      "nama": "ADLI FADLURAHMAN"
+    },
+    {
+      "nim": "0110226054",
+      "nama": "SITI RAHMA PEBRIANTI"
+    },
+    {
+      "nim": "0110226056",
+      "nama": "WAFA AULIYA LUBIS"
+    },
+    {
+      "nim": "0110226057",
+      "nama": "ZULFAA JAUZAA"
+    },
+    {
+      "nim": "0110226059",
+      "nama": "RAGA SAMBANG KUMARA"
+    },
+    {
+      "nim": "0110226061",
+      "nama": "RAFI ATHAILLAH RAHMAN"
+    },
+    {
+      "nim": "0110226062",
+      "nama": "RAFI AHMAD FAUZI"
+    },
+    {
+      "nim": "0110226064",
+      "nama": "MUHAMMAD ALVARREL ATTA ALWI"
+    },
+    {
+      "nim": "0110226069",
+      "nama": "INTAN NIRMALA"
+    },
+    {
+      "nim": "0110226071",
+      "nama": "MUHAMMAD RASYID RIDHO"
+    },
+    {
+      "nim": "0110226075",
+      "nama": "NURUL AMALIA"
+    },
+    {
+      "nim": "0110226076",
+      "nama": "RIZKIA AULADINA"
+    },
+    {
+      "nim": "0110226078",
+      "nama": "LAISHAH NOVA TRIANI AZZAHRA"
+    },
+    {
+      "nim": "0110226079",
+      "nama": "MUHAMMAD DINNU"
+    },
+    {
+      "nim": "0110226081",
+      "nama": "AFDIAH HASANAH LUBIS"
+    },
+    {
+      "nim": "0110226082",
+      "nama": "MUHAMMAD BAITURRAHIM"
+    },
+    {
+      "nim": "0110226083",
+      "nama": "ISRA AGUSTINA"
+    },
+    {
+      "nim": "0110226086",
+      "nama": "ARGA UZUMAKI DWIYAN"
+    },
+    {
+      "nim": "0110226088",
+      "nama": "SYAMINDERA WAHYU DHARMAWAN"
+    },
+    {
+      "nim": "0110226089",
+      "nama": "RAFA APRLYANI A'ZAHRA"
+    },
+    {
+      "nim": "0110226090",
+      "nama": "MILLAH HANIFAH"
+    },
+    {
+      "nim": "0110226091",
+      "nama": "SEFTIAN AJIE SAPUTRA"
+    },
+    {
+      "nim": "0110226094",
+      "nama": "MUHAMAD RASYA FATTAH AR RIZQY"
+    },
+    {
+      "nim": "0110226096",
+      "nama": "DELI PERMATA SARI"
+    },
+    {
+      "nim": "0110226097",
+      "nama": "RASYA NUR RAMADHAN"
+    },
+    {
+      "nim": "0110226098",
+      "nama": "RADEN AHMAD HABIBILLAH"
+    },
+    {
+      "nim": "0110226099",
+      "nama": "MUHAMMAD RIFQI ABDULLAH"
+    },
+    {
+      "nim": "0110226100",
+      "nama": "ZIDANE HAFIZH ALI"
+    },
+    {
+      "nim": "0110226102",
+      "nama": "MUHAMMAD RASYAD ZAIN"
+    },
+    {
+      "nim": "0110226108",
+      "nama": "ZASKIA RASYA AMALIAH"
+    },
+    {
+      "nim": "0110226112",
+      "nama": "MUHAMMAD AZRIEL ILHAM"
+    },
+    {
+      "nim": "0110226113",
+      "nama": "FAHRI APRIZAL"
+    },
+    {
+      "nim": "0110226114",
+      "nama": "DHEZAN SHAKTI AL HAJJ"
+    },
+    {
+      "nim": "0110226118",
+      "nama": "CHRISTIAN SOYA NIRON"
+    },
+    {
+      "nim": "0110226120",
+      "nama": "RAZZAN RIZQI SUWONDO"
+    },
+    {
+      "nim": "0110226121",
+      "nama": "HABIBI MUDZAKIR"
+    },
+    {
+      "nim": "0110226122",
+      "nama": "HANIF PUTRA BHAKTI"
+    },
+    {
+      "nim": "0110226123",
+      "nama": "ABDULLAH QOWIY"
+    },
+    {
+      "nim": "0110226124",
+      "nama": "FAHRI AKBAR FADILAH"
+    },
+    {
+      "nim": "0110226125",
+      "nama": "FIKRI AQSA ROBAIN"
+    },
+    {
+      "nim": "0110226131",
+      "nama": "HERNI"
+    },
+    {
+      "nim": "0110226132",
+      "nama": "ASYIFA FAUZIAH"
+    },
+    {
+      "nim": "0110226134",
+      "nama": "FITRI RAHMA"
+    },
+    {
+      "nim": "0110226136",
+      "nama": "GAYS GAZALBA"
+    },
+    {
+      "nim": "0110226139",
+      "nama": "ARKAN ZAHRAN RAMADHAN"
+    },
+    {
+      "nim": "0110226140",
+      "nama": "MUHAMMAD YASIR FAUZAN"
+    },
+    {
+      "nim": "0110226143",
+      "nama": "JUNIATUN TANJUNG"
+    },
+    {
+      "nim": "0110226146",
+      "nama": "RHIKY SETIAWAN"
+    },
+    {
+      "nim": "0110226150",
+      "nama": "MUHAMMAD ALIEFI ZIKRI"
+    },
+    {
+      "nim": "0110226153",
+      "nama": "AISYAH NABILA RAHMAH"
+    },
+    {
+      "nim": "0110226154",
+      "nama": "SOFIYYAH"
+    },
+    {
+      "nim": "0110226158",
+      "nama": "MUHAMMAD AYYAS ATTAUHIDA"
+    },
+    {
+      "nim": "0110226159",
+      "nama": "KAISSA NARARYA RAFIF"
+    },
+    {
+      "nim": "0110226160",
+      "nama": "SYAHLINA RAIDIN SITUMEANG"
+    },
+    {
+      "nim": "0110226163",
+      "nama": "MUHAMMAD NOVAL REZA RAMADHAN"
+    },
+    {
+      "nim": "0110226164",
+      "nama": "ALNOV BAYHAQI"
+    },
+    {
+      "nim": "0110226167",
+      "nama": "NASYWAH RASYADAH"
+    },
+    {
+      "nim": "0110226170",
+      "nama": "MUH ALFINA REZA"
+    },
+    {
+      "nim": "0110226173",
+      "nama": "RADITHYA ARDHANI"
+    },
+    {
+      "nim": "0110226175",
+      "nama": "MUHAMMAD ABDUL MALIK"
+    },
+    {
+      "nim": "0110226177",
+      "nama": "LHUTFI ARIF FRIDUAR"
+    },
+    {
+      "nim": "0110226182",
+      "nama": "SUHAIL ASLAM"
+    },
+    {
+      "nim": "0110226186",
+      "nama": "FATIH ABDULLAH AZZAM"
+    }
+  ],
+  "matkul": [
+    {
+      "kode": "OAK",
+      "nama": "Organisasi dan Arsitektur Komputer",
+      "hari": "Senin",
+      "jam_mulai": "08:00",
+      "durasi_menit": 60,
+      "toleransi_menit": 5,
+      "peserta": [
+        "0110226003"
+      ]
+    }
+  ],
+  "absensi": [],
+  "pengaturan": {
+    "offset_detik": 0
+  }
+}
